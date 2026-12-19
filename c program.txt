@@ -1,0 +1,66 @@
+int main()
+{
+    //student name, student rollno,student clgname,
+    //student age,studet divition,student mobile number
+    //Storing the student data
+
+    char name[] = {"Lathika"};
+    char rollno[] = {"25G01A3204"};
+    char clgname[] = {"SVPP"};
+    int age = 19;
+    char divition[] = {"Fisrt divition"};
+    char mobile[] = {"9989014320"};
+
+    printf("STudent details:\n");
+    printf("Student name:%s\n",name);
+    printf("Roll number:%s\n",rollno);
+    printf("College name:%s\n",clgname);
+    printf("Age:%d\n",age);
+    printf("Divition:%s\n",divition);
+    printf("Mobile number:%s\n",mobile);
+}
+
+
+
+
+
+
+
+
+
+
+
+#include<stdio.h>
+int main()
+{
+    int notebook_cost=45;
+    int pen_cost=15;
+    int total_cost=notebook_cost+pen_cost;
+    printf("total amount needs to pay : %d",total_cost);
+    return 0;
+}
+
+
+
+
+
+
+#include<stdio.h>
+int main()
+{
+    //int pizza=100,puff=20,cool_drink=10;
+    int no_of_pizza,no_of_puff,no_of_cooldrink;
+    printf("Enter no of pizzas bought :");
+    scanf("%d",&no_of_pizza);
+    printf("Enter no of puffs bought :");
+    scanf("%d",&no_of_puff);
+    printf("Enter no of cooldrinks bought :");
+    scanf("%d",&no_of_cooldrink);
+    //int Total_amount=((100*no_of_pizza)+(20*no_of_puff)+(10*no_of_cooldrinks))
+    printf("\n");
+    printf("\nno of pizzas :%d",no_of_pizza);
+    printf("\nno of puffs :%d",no_of_puff);
+    printf("\nno of cooldrinks :%d",no_of_cooldrink);
+    printf("\nToltal price=%d",((100*no_of_pizza)+(20*no_of_puff)+(10*no_of_cooldrinks)));
+
+}
